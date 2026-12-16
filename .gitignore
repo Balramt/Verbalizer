@@ -29,6 +29,8 @@ wandb/
 *.pth
 *.log
 
+
+.vscode/
 .venv/
 venv/
 env/
