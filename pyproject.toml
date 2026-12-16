@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "owl2nl-verbalizer"
+version = "0.1.0"
+description = "Verified Neuro-Symbolic OWL 2 and Description Logic Verbalizer"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "owlapy>=1.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
