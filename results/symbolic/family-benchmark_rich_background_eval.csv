@@ -1,0 +1,28 @@
+dataset,source_class,axiom_kind,expr_str,symbolic_draft,verifier_passed,failure_reasons,max_depth,clause_count,plan_max_modifier_depth,plan_has_disjunction,plan_has_negation,contract_cardinalities,contract_universals,contract_negations
+family-benchmark_rich_background,Brother,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Male'))",male,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Brother,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'PersonWithASibling'))",person with a sibling,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Child,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Person'))",person,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Daughter,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Child'))",child,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Daughter,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Female'))",female,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Father,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Male'))",male,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Father,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Parent'))",parent,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Female,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Person'))",person,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Grandchild,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Child'))",child,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Granddaughter,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Female'))",female,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Granddaughter,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Grandchild'))",grandchild,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Grandfather,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Grandparent'))",grandparent,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Grandfather,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Male'))",male,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Grandmother,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Female'))",female,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Grandmother,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Grandparent'))",grandparent,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Grandparent,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Parent'))",parent,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Grandson,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Grandchild'))",grandchild,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Grandson,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Male'))",male,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Male,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Person'))",person,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Mother,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Female'))",female,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Mother,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Parent'))",parent,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Parent,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Person'))",person,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,PersonWithASibling,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Person'))",person,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Sister,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Female'))",female,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Sister,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'PersonWithASibling'))",person with a sibling,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Son,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Child'))",child,True,,0,0,0,False,False,0,0,0
+family-benchmark_rich_background,Son,SubClassOf,"OWLClass(IRI('http://www.benchmark.org/family#', 'Male'))",male,True,,0,0,0,False,False,0,0,0

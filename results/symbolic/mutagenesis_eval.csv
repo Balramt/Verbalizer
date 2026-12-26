@@ -1,0 +1,83 @@
+dataset,source_class,axiom_kind,expr_str,symbolic_draft,verifier_passed,failure_reasons,max_depth,clause_count,plan_max_modifier_depth,plan_has_disjunction,plan_has_negation,contract_cardinalities,contract_universals,contract_negations
+mutagenesis,Anthracene,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Arsenic,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Ball3,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Barium,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Benzene,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Bond-1,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Bond'))",bond,True,,0,0,0,False,False,0,0,0
+mutagenesis,Bond-2,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Bond'))",bond,True,,0,0,0,False,False,0,0,0
+mutagenesis,Bond-3,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Bond'))",bond,True,,0,0,0,False,False,0,0,0
+mutagenesis,Bond-4,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Bond'))",bond,True,,0,0,0,False,False,0,0,0
+mutagenesis,Bond-5,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Bond'))",bond,True,,0,0,0,False,False,0,0,0
+mutagenesis,Bond-7,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Bond'))",bond,True,,0,0,0,False,False,0,0,0
+mutagenesis,Bromine,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Bromine-94,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Bromine'))",bromine,True,,0,0,0,False,False,0,0,0
+mutagenesis,Calcium,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-10,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-14,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-16,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-19,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-194,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-195,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-21,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-22,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-230,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-232,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-25,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-26,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-27,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-28,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon-29,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Carbon'))",carbon,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon_5_aromatic_ring,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Carbon_6_ring,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Chlorine,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Chlorine-93,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Chlorine'))",chlorine,True,,0,0,0,False,False,0,0,0
+mutagenesis,Copper,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Fluorine,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Fluorine-92,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Fluorine'))",fluorine,True,,0,0,0,False,False,0,0,0
+mutagenesis,Gallium,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Hetero_aromatic_5_ring,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Hetero_aromatic_6_ring,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Hydrogen,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Hydrogen-1,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Hydrogen'))",hydrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Hydrogen-3,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Hydrogen'))",hydrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Hydrogen-8,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Hydrogen'))",hydrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Iodine,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Iodine-95,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Iodine'))",iodine,True,,0,0,0,False,False,0,0,0
+mutagenesis,Krypton,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Lead,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Manganese,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Mercury,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Methyl,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Molybdenum,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Nitro,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Nitrogen,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Nitrogen-31,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Nitrogen'))",nitrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Nitrogen-32,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Nitrogen'))",nitrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Nitrogen-34,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Nitrogen'))",nitrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Nitrogen-35,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Nitrogen'))",nitrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Nitrogen-36,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Nitrogen'))",nitrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Nitrogen-38,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Nitrogen'))",nitrogen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen-40,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Oxygen'))",oxygen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen-41,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Oxygen'))",oxygen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen-42,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Oxygen'))",oxygen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen-45,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Oxygen'))",oxygen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen-49,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Oxygen'))",oxygen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen-50,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Oxygen'))",oxygen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen-51,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Oxygen'))",oxygen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Oxygen-52,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Oxygen'))",oxygen,True,,0,0,0,False,False,0,0,0
+mutagenesis,Phenanthrene,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Phosphorus,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Ring_size_5,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Ring_size_6,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'RingStructure'))",ring structure,True,,0,0,0,False,False,0,0,0
+mutagenesis,Selenium,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Sodium,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Sulfur,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Sulfur-72,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Sulfur'))",sulfur,True,,0,0,0,False,False,0,0,0
+mutagenesis,Tellurium,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Tin,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Titanium,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Vanadium,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
+mutagenesis,Zinc,SubClassOf,"OWLClass(IRI('http://dl-learner.org/mutagenesis#', 'Atom'))",atom,True,,0,0,0,False,False,0,0,0
